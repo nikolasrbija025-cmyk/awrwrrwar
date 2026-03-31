@@ -1,0 +1,162 @@
+
+/* Real PS2-style edit CSS for Gamepad Viewer */
+.controller.edit,
+.edit.controller {
+  position: relative !important;
+  width: 1200px !important;
+  height: 700px !important;
+  transform-origin: top left;
+  background: transparent !important;
+  filter: none !important;
+}
+
+.controller.edit::before,
+.edit.controller::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml;utf8,%0A%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%201200%20700%22%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22body%22%20x1%3D%220%22%20x2%3D%220%22%20y1%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%237d7d82%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2255%25%22%20stop-color%3D%22%235f6065%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234d4e53%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22dark%22%20x1%3D%220%22%20x2%3D%220%22%20y1%3D%220%22%20y2%3D%221%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%233b3c42%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%2326272b%22/%3E%0A%20%20%20%20%3C/linearGradient%3E%0A%20%20%20%20%3CradialGradient%20id%3D%22shine%22%20cx%3D%2250%25%22%20cy%3D%2222%25%22%20r%3D%2260%25%22%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.55%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%2240%25%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%22.12%22/%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%23ffffff%22%20stop-opacity%3D%220%22/%3E%0A%20%20%20%20%3C/radialGradient%3E%0A%20%20%20%20%3Cfilter%20id%3D%22shadow%22%20x%3D%22-20%25%22%20y%3D%22-20%25%22%20width%3D%22150%25%22%20height%3D%22150%25%22%3E%0A%20%20%20%20%20%20%3CfeDropShadow%20dx%3D%220%22%20dy%3D%2216%22%20stdDeviation%3D%2218%22%20flood-color%3D%22%23000%22%20flood-opacity%3D%22.35%22/%3E%0A%20%20%20%20%3C/filter%3E%0A%20%20%3C/defs%3E%0A%0A%20%20%3Crect%20width%3D%221200%22%20height%3D%22700%22%20fill%3D%22none%22/%3E%0A%0A%20%20%3C%21--%20controller%20body%20--%3E%0A%20%20%3Cg%20filter%3D%22url%28%23shadow%29%22%3E%0A%20%20%20%20%3Cpath%20d%3D%22M347%20182%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C287%20188%20246%20213%20218%20255%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C189%20299%20157%20398%20145%20471%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C129%20569%20145%20639%20198%20675%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C244%20705%20295%20695%20346%20637%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C390%20587%20442%20543%20517%20530%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L683%20530%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C758%20543%20810%20587%20854%20637%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C905%20695%20956%20705%201002%20675%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C1055%20639%201071%20569%201055%20471%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C1043%20398%201011%20299%20982%20255%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C954%20213%20913%20188%20853%20182%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L744%20187%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C724%20189%20708%20195%20692%20211%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L650%20250%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C634%20264%20614%20272%20600%20272%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C586%20272%20566%20264%20550%20250%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L508%20211%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C492%20195%20476%20189%20456%20187%0A%20%20%20%20%20%20%20%20%20%20%20%20%20Z%22%0A%20%20%20%20%20%20%20%20%20%20fill%3D%22url%28%23body%29%22%20stroke%3D%22%2326272b%22%20stroke-width%3D%2210%22%20/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M347%20182%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C287%20188%20246%20213%20218%20255%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C189%20299%20157%20398%20145%20471%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C129%20569%20145%20639%20198%20675%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C244%20705%20295%20695%20346%20637%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C390%20587%20442%20543%20517%20530%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L683%20530%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C758%20543%20810%20587%20854%20637%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C905%20695%20956%20705%201002%20675%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C1055%20639%201071%20569%201055%20471%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C1043%20398%201011%20299%20982%20255%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C954%20213%20913%20188%20853%20182%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L744%20187%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C724%20189%20708%20195%20692%20211%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L650%20250%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C634%20264%20614%20272%20600%20272%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C586%20272%20566%20264%20550%20250%0A%20%20%20%20%20%20%20%20%20%20%20%20%20L508%20211%0A%20%20%20%20%20%20%20%20%20%20%20%20%20C492%20195%20476%20189%20456%20187%0A%20%20%20%20%20%20%20%20%20%20%20%20%20Z%22%0A%20%20%20%20%20%20%20%20%20%20fill%3D%22url%28%23shine%29%22%20/%3E%0A%20%20%20%20%3C%21--%20shoulder%20decks%20--%3E%0A%20%20%20%20%3Cpath%20d%3D%22M272%20198%20C293%20141%20341%20117%20405%20109%20C453%20103%20488%20107%20520%20127%20L489%20171%20C461%20153%20436%20149%20399%20152%20C345%20157%20307%20174%20272%20198%20Z%22%0A%20%20%20%20%20%20%20%20%20%20fill%3D%22%236e6f75%22%20stroke%3D%22%2325262a%22%20stroke-width%3D%228%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M928%20198%20C907%20141%20859%20117%20795%20109%20C747%20103%20712%20107%20680%20127%20L711%20171%20C739%20153%20764%20149%20801%20152%20C855%20157%20893%20174%20928%20198%20Z%22%0A%20%20%20%20%20%20%20%20%20%20fill%3D%22%236e6f75%22%20stroke%3D%22%2325262a%22%20stroke-width%3D%228%22/%3E%0A%20%20%20%20%3C%21--%20grips%20accents%20--%3E%0A%20%20%20%20%3Cpath%20d%3D%22M257%20296%20C220%20365%20196%20444%20189%20520%20C184%20577%20189%20615%20213%20651%22%20fill%3D%22none%22%20stroke%3D%22%238c8d92%22%20stroke-opacity%3D%22.33%22%20stroke-width%3D%2213%22/%3E%0A%20%20%20%20%3Cpath%20d%3D%22M943%20296%20C980%20365%201004%20444%201011%20520%20C1016%20577%201011%20615%20987%20651%22%20fill%3D%22none%22%20stroke%3D%22%238c8d92%22%20stroke-opacity%3D%22.33%22%20stroke-width%3D%2213%22/%3E%0A%20%20%3C/g%3E%0A%0A%20%20%3C%21--%20center%20area%20--%3E%0A%20%20%3Cg%20opacity%3D%22.92%22%3E%0A%20%20%20%20%3Crect%20x%3D%22562%22%20y%3D%22200%22%20width%3D%2276%22%20height%3D%2256%22%20rx%3D%2218%22%20fill%3D%22url%28%23dark%29%22%20stroke%3D%22%231f2024%22%20stroke-width%3D%225%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22490%22%20cy%3D%22305%22%20r%3D%2226%22%20fill%3D%22%2343444a%22%20stroke%3D%22%23212227%22%20stroke-width%3D%226%22/%3E%0A%20%20%20%20%3Ccircle%20cx%3D%22710%22%20cy%3D%22305%22%20r%3D%2226%22%20fill%3D%22%2343444a%22%20stroke%3D%22%23212227%22%20stroke-width%3D%226%22/%3E%0A%20%20%20%20%3Crect%20x%3D%22548%22%20y%3D%22296%22%20width%3D%2218%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%233e3f45%22/%3E%0A%20%20%20%20%3Crect%20x%3D%22634%22%20y%3D%22296%22%20width%3D%2218%22%20height%3D%2211%22%20rx%3D%222%22%20fill%3D%22%233e3f45%22/%3E%0A%20%20%20%20%3Ctext%20x%3D%22490%22%20y%3D%22312%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2216%22%20fill%3D%22%23c8c9ce%22%3ESELECT%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%22710%22%20y%3D%22312%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2216%22%20fill%3D%22%23c8c9ce%22%3ESTART%3C/text%3E%0A%20%20%20%20%3Ctext%20x%3D%22600%22%20y%3D%22237%22%20text-anchor%3D%22middle%22%20font-family%3D%22Arial%22%20font-size%3D%2220%22%20fill%3D%22%23d3d4d8%22%3ESONY%3C/text%3E%0A%20%20%3C/g%3E%0A%3C/svg%3E%0A") no-repeat center center / contain;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Hide Xbox shell artwork but keep live inputs */
+.controller.edit .base,
+.controller.edit .bumpers,
+.controller.edit .triggers,
+.controller.edit .touchpad,
+.controller.edit .quadrant,
+.edit.controller .base,
+.edit.controller .bumpers,
+.edit.controller .triggers,
+.edit.controller .touchpad,
+.edit.controller .quadrant {
+  opacity: 0 !important;
+}
+
+/* generic live parts above svg */
+.controller.edit .button,
+.controller.edit .stick,
+.controller.edit .dpad,
+.controller.edit .back,
+.controller.edit .start,
+.edit.controller .button,
+.edit.controller .stick,
+.edit.controller .dpad,
+.edit.controller .back,
+.edit.controller .start {
+  z-index: 2 !important;
+}
+
+/* Hide xbox letters/icons text, use symbols */
+.controller.edit .button,
+.edit.controller .button {
+  width: 62px !important;
+  height: 62px !important;
+  border-radius: 50% !important;
+  background: rgba(32,32,36,.28) !important;
+  border: 4px solid rgba(20,20,23,.78) !important;
+  box-shadow: inset 0 3px 8px rgba(255,255,255,.08), 0 5px 14px rgba(0,0,0,.28) !important;
+  color: transparent !important;
+  font-size: 0 !important;
+}
+.controller.edit .button.pressed,
+.edit.controller .button.pressed {
+  transform: scale(.95);
+  box-shadow: inset 0 2px 8px rgba(255,255,255,.12), 0 0 18px rgba(255,255,255,.16) !important;
+}
+
+/* Face positions */
+.controller.edit .a, .edit.controller .a { left: 827px !important; top: 392px !important; }
+.controller.edit .b, .edit.controller .b { left: 907px !important; top: 320px !important; }
+.controller.edit .x, .edit.controller .x { left: 748px !important; top: 320px !important; }
+.controller.edit .y, .edit.controller .y { left: 827px !important; top: 247px !important; }
+
+/* PS symbols */
+.controller.edit .a::after, .edit.controller .a::after,
+.controller.edit .b::after, .edit.controller .b::after,
+.controller.edit .x::after, .edit.controller .x::after,
+.controller.edit .y::after, .edit.controller .y::after {
+  position: absolute; inset: 0;
+  display: flex; align-items: center; justify-content: center;
+  font-family: Arial, sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: white;
+}
+.controller.edit .a::after, .edit.controller .a::after { content: "✕"; color: #5ea8ff; }
+.controller.edit .b::after, .edit.controller .b::after { content: "◯"; color: #ff6d7a; }
+.controller.edit .x::after, .edit.controller .x::after { content: "□"; color: #ff85d8; }
+.controller.edit .y::after, .edit.controller .y::after { content: "△"; color: #72dd74; }
+
+/* Sticks */
+.controller.edit .stick, .edit.controller .stick {
+  width: 118px !important;
+  height: 118px !important;
+  border-radius: 50% !important;
+  background:
+    radial-gradient(circle at 50% 50%, #4d4e54 0 24px, #2f3035 25px 40px, #6a6b70 41px 46px, #2b2c30 47px 58px) !important;
+  box-shadow: inset 0 3px 8px rgba(255,255,255,.12), 0 8px 18px rgba(0,0,0,.32) !important;
+}
+.controller.edit .stick.left, .edit.controller .stick.left {
+  left: 270px !important; top: 330px !important;
+}
+.controller.edit .stick.right, .edit.controller .stick.right {
+  left: 813px !important; top: 330px !important;
+}
+
+/* D-pad */
+.controller.edit .dpad, .edit.controller .dpad {
+  left: 314px !important; top: 403px !important; width: 146px !important; height: 146px !important;
+}
+.controller.edit .dpad *, .edit.controller .dpad * {
+  background: #3b3c41 !important;
+  border-color: #24252a !important;
+  box-shadow: inset 0 2px 4px rgba(255,255,255,.09), 0 4px 8px rgba(0,0,0,.25) !important;
+}
+.controller.edit .dpad .up, .edit.controller .dpad .up { top: 0 !important; left: 46px !important; width: 54px !important; height: 54px !important; }
+.controller.edit .dpad .down, .edit.controller .dpad .down { top: 92px !important; left: 46px !important; width: 54px !important; height: 54px !important; }
+.controller.edit .dpad .left, .edit.controller .dpad .left { top: 46px !important; left: 0 !important; width: 54px !important; height: 54px !important; }
+.controller.edit .dpad .right, .edit.controller .dpad .right { top: 46px !important; left: 92px !important; width: 54px !important; height: 54px !important; }
+
+/* start/select */
+.controller.edit .back, .edit.controller .back,
+.controller.edit .start, .edit.controller .start {
+  width: 34px !important;
+  height: 20px !important;
+  border-radius: 10px !important;
+  background: #3a3b41 !important;
+  border: 3px solid #232429 !important;
+  box-shadow: inset 0 1px 3px rgba(255,255,255,.08), 0 3px 8px rgba(0,0,0,.22) !important;
+}
+.controller.edit .back, .edit.controller .back { left: 468px !important; top: 288px !important; }
+.controller.edit .start, .edit.controller .start { left: 698px !important; top: 288px !important; }
+
+/* shoulders */
+.controller.edit .bumper.left, .edit.controller .bumper.left,
+.controller.edit .trigger.left, .edit.controller .trigger.left,
+.controller.edit .bumper.right, .edit.controller .bumper.right,
+.controller.edit .trigger.right, .edit.controller .trigger.right {
+  width: 170px !important;
+  height: 38px !important;
+  border-radius: 18px !important;
+  background: rgba(58,59,64,.88) !important;
+  border: 4px solid #222328 !important;
+}
+.controller.edit .bumper.left, .edit.controller .bumper.left { left: 214px !important; top: 110px !important; }
+.controller.edit .trigger.left, .edit.controller .trigger.left { left: 214px !important; top: 68px !important; }
+.controller.edit .bumper.right, .edit.controller .bumper.right { left: 817px !important; top: 110px !important; }
+.controller.edit .trigger.right, .edit.controller .trigger.right { left: 817px !important; top: 68px !important; }
+
+/* hide xbox/home center glow stuff if present */
+.controller.edit .meta,
+.controller.edit .guide,
+.edit.controller .meta,
+.edit.controller .guide {
+  opacity: 0 !important;
+}
+
+/* keep page background transparent/clean in OBS */
+body {
+  background: transparent !important;
+}
